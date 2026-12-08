@@ -4,7 +4,7 @@ Contributors: aguseo, bordoni, borkweb, brianjessee, leahkoerper, lucatume, neil
 Donate link: https://evnt.is/4o
 Tags: developer-tools, custom post, filter, column, wp-admin
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 License: GPL v2
 Stable tag: 4.5.8
 Requires PHP: 7.4
@@ -77,7 +77,7 @@ Our Premium Plugins and Services:
 
 = [4.5.8] 2026-11-05 =
 
-* Security - Hardened the rendering of saved and active filter values on the admin list screen.
+* Security - Hardened the rendering of saved and active filter values on the admin list screen. Props to Harry Nguyen for reporting.
 
 = [4.5.7] 2026-10-15 =
 

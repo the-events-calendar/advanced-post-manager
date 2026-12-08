@@ -2,7 +2,7 @@
 
 ### [4.5.8] 2026-11-04
 
-* Security - Hardened the rendering of saved and active filter values on the admin list screen.
+* Security - Hardened the rendering of saved and active filter values on the admin list screen. Props to Harry Nguyen for reporting.
 
 ### [4.5.7] 2026-10-15
 
